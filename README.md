@@ -39,18 +39,4 @@ const aryan = {
 | **[Countr](https://github.com/Aryan-Jangra07/countr)** · [live](https://countr-one.vercel.app) | Bookkeeping app for small shops: sales, expenses, credit, stock and GST bills | Node.js, three.js |
 | **[IoT Telemetry Platform](https://github.com/Aryan-Jangra07/IoT-device-telemetry-management)** | Manage IoT devices and view live telemetry on a dashboard | MQTT, InfluxDB, MongoDB, React |
 
-### 📈 Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Aryan-Jangra07&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=e5e7eb" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan-Jangra07&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=e5e7eb&langs_count=6" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aryan-Jangra07&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=e5e7eb&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=9ca3af" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aryan-Jangra07&style=flat-square&color=6d28d9&label=Profile+views" />
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:1a1033&height=4&section=footer" width="100%" />

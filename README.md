@@ -20,7 +20,7 @@
 <img src="assets/sec-stack.svg?v=2" width="100%" alt="Stack" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,go,react,nodejs,express,kubernetes,docker,mongodb,postgres,git" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=js,python,go,html,css,react,redux,nodejs,express,mongodb,postgres,docker,git,github,vscode,postman,figma&perline=9" alt="stack" />
 </p>
 
 <br>

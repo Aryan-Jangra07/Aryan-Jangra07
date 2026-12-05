@@ -6,7 +6,7 @@
     .dot { animation: move 4s ease-in-out infinite; }
     @keyframes move { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(760px); opacity: 0; } }
   </style>
-  <text x="4" y="40" font-size="15" fill="#64748b" letter-spacing="3">02</text>
+  <text x="4" y="40" font-size="15" fill="#64748b" letter-spacing="3">01</text>
   <text x="44" y="40" font-size="22" font-weight="800" fill="#f8fafc" letter-spacing="4">PROJECTS</text>
   <rect x="230" y="33" width="966" height="2" fill="url(#ln)"/>
   <circle class="dot" cx="230" cy="34" r="4" fill="#22d3ee" filter="url(#glow)"/>

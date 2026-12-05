@@ -26,4 +26,11 @@
 | [**Volunteer Platform**](https://github.com/riturajarvind149/Volunteer-Nonprofit-Management-Platform) · [live](https://volunteer-nonprofit-frontend.vercel.app) | Volunteer and NGO management with QR check-in and hours tracking | React, Node.js |
 | [**IoT Telemetry**](https://github.com/Aryan-Jangra07/IoT-device-telemetry-management) | Device management with live telemetry dashboards | MQTT, InfluxDB, React |
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aryan-Jangra07/Aryan-Jangra07/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Aryan-Jangra07/Aryan-Jangra07/output/snake.svg" alt="contribution snake" width="100%" />
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e1b4b&height=100&section=footer" width="100%" />

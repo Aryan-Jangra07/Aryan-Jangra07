@@ -1,105 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05060f"/>
-      <stop offset="0.6" stop-color="#0a0820"/>
-      <stop offset="1" stop-color="#140a2e"/>
+      <stop offset="0" stop-color="#0b0d17"/>
+      <stop offset="1" stop-color="#151131"/>
     </linearGradient>
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.5" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#e879f9"/>
-      <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1;2;1" dur="6s" repeatCount="indefinite"/>
+      <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
     <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#22d3ee" opacity="0.18"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" opacity="0.08"/>
     </pattern>
-    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.35"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
-    <clipPath id="type"><rect x="70" y="232" width="0" height="40">
-      <animate attributeName="width" from="0" to="760" begin="0.6s" dur="2.4s" fill="freeze"/>
-    </rect></clipPath>
+    <clipPath id="frame"><rect width="1200" height="300" rx="16"/></clipPath>
   </defs>
-
   <style>
-    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; }
-    .spin { transform-box: fill-box; transform-origin: center; animation: spin 18s linear infinite; }
-    .spin-r { transform-box: fill-box; transform-origin: center; animation: spin 11s linear infinite reverse; }
-    .pulse { animation: pulse 1.6s ease-in-out infinite; }
-    .blink { animation: blink 1s steps(1) infinite; }
-    .scan { animation: scan 5s linear infinite; }
-    .gc { animation: gc 4s steps(1) infinite; }
-    .gm { animation: gm 4s steps(1) infinite; }
-    .flick { animation: flick 7s linear infinite; }
-    .fade { opacity: 0; animation: fade 1s ease-out forwards; }
-    .d1 { animation-delay: 3.0s; } .d2 { animation-delay: 3.4s; } .d3 { animation-delay: 3.8s; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
-    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
-    @keyframes scan { from { transform: translateY(-80px); } to { transform: translateY(400px); } }
-    @keyframes gc { 0%,88%,100% { transform: translate(0,0); opacity: 0; } 89% { transform: translate(-5px,2px); opacity: .8; } 91% { transform: translate(4px,-1px); opacity: .8; } 93% { transform: translate(0,0); opacity: 0; } }
-    @keyframes gm { 0%,88%,100% { transform: translate(0,0); opacity: 0; } 89% { transform: translate(5px,-2px); opacity: .8; } 91% { transform: translate(-3px,1px); opacity: .8; } 93% { transform: translate(0,0); opacity: 0; } }
-    @keyframes flick { 0%,95%,100% { opacity: 1; } 96% { opacity: .55; } 97% { opacity: 1; } 98% { opacity: .7; } }
-    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    text { font-family: 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; }
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,monospace; }
+    .in { opacity: 0; animation: in .9s ease-out forwards; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; }
+    @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   </style>
-
   <g clip-path="url(#frame)">
-    <rect width="1200" height="380" fill="url(#bg)"/>
-    <rect width="1200" height="380" fill="url(#dots)"/>
-    <circle cx="980" cy="190" r="260" fill="url(#halo)"/>
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <circle cx="1000" cy="150" r="240" fill="url(#halo)"/>
+    <polygon points="1000,70 1062.5,100.1 1078,167.8 1034.7,222 965.3,222 922,167.8 937.5,100.1" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
+    <polygon points="1000,105 1035.2,122 1043.9,160 1019.5,190.5 980.5,190.5 956.1,160 964.8,122" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5"/>
 
-    <!-- HUD rings -->
-    <g transform="translate(0,0)" filter="url(#softglow)">
-      <circle class="spin-r" cx="980" cy="190" r="108" fill="none" stroke="#e879f9" stroke-width="2" stroke-dasharray="80 40 10 40" opacity="0.8"/>
-      <circle class="spin" cx="980" cy="190" r="84" fill="none" stroke="#a78bfa" stroke-width="1" stroke-dasharray="2 6" opacity="0.7"/>
-      <polygon class="spin-r" points="980,142 1017.5,160.1 1026.8,200.7 1000.8,233.2 959.2,233.2 933.2,200.7 942.5,160.1" fill="#22d3ee" fill-opacity="0.06" stroke="#22d3ee" stroke-width="2"/>
-      <circle class="pulse" cx="980" cy="190" r="6" fill="#e879f9"/>
+    <g class="in">
+      <text x="80" y="140" font-size="64" font-weight="700" fill="#f1f5f9" letter-spacing="1">Aryan Jangra</text>
+      <rect x="82" y="162" width="72" height="4" rx="2" fill="url(#accent)"/>
     </g>
-
-    <!-- name with glitch layers -->
-    <g class="mono" font-size="84" font-weight="800" letter-spacing="6">
-      <text class="gc" x="70" y="185" fill="#22d3ee">ARYAN JANGRA</text>
-      <text class="gm" x="70" y="185" fill="#e879f9">ARYAN JANGRA</text>
-      <text class="flick" x="70" y="185" fill="url(#neon)" filter="url(#glow)">ARYAN JANGRA</text>
-    </g>
-
-    <!-- typed subtitle -->
-    <g clip-path="url(#type)">
-      <text class="mono" x="72" y="258" font-size="22" fill="#e2e8f0" letter-spacing="1">&gt; full-stack engineer // cloud-native open source</text>
-    </g>
-
-    <!-- status row -->
-    <g class="mono" font-size="14" letter-spacing="2">
-      <g class="fade d1">
-        <circle class="pulse" cx="80" cy="309" r="5" fill="#22c55e"/>
-        <text x="94" y="314" fill="#22c55e">ONLINE</text>
-      </g>
-      <text class="fade d2" x="190" y="314" fill="#94a3b8">BANGALORE, IN</text>
-    </g>
-
-    <!-- corner brackets -->
-    <g fill="none" stroke="#22d3ee" stroke-width="2.5" opacity="0.9">
-      <path d="M24 64 V24 H64"/>
-      <path d="M1136 24 H1176 V64"/>
-      <path d="M24 316 V356 H64"/>
-      <path d="M1136 356 H1176 V316"/>
-    </g>
+    <text class="in d1" x="80" y="208" font-size="22" fill="#cbd5e1">Full-stack developer · cloud-native open source</text>
+    <text class="in d2 mono" x="80" y="244" font-size="15" fill="#64748b" letter-spacing="1">Bangalore, India</text>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" fill="none" stroke="#1f2a44"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#1f2937"/>
 </svg>

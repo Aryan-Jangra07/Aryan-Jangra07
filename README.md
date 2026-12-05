@@ -1,7 +1,7 @@
-<h1 align="center">Aryan Jangra</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=180&section=header&text=Aryan%20Jangra&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
 
 <p align="center">
-  Full-stack developer from Bangalore, contributing to Kubernetes and CNCF projects.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+from+Bangalore;Contributing+to+Kubernetes+and+CNCF+projects;Volcano+%C2%B7+Headlamp+%C2%B7+BOMHort" alt="typing" />
 </p>
 
 <p align="center">
@@ -25,3 +25,5 @@
 | [**Countr**](https://github.com/Nitin-verma15/CounterBook) · [live](https://countr-one.vercel.app) | Bookkeeping for small shops: sales, credit, stock, GST bills | Node.js, Express |
 | [**Volunteer Platform**](https://github.com/riturajarvind149/Volunteer-Nonprofit-Management-Platform) · [live](https://volunteer-nonprofit-frontend.vercel.app) | Volunteer and NGO management with QR check-in and hours tracking | React, Node.js |
 | [**IoT Telemetry**](https://github.com/Aryan-Jangra07/IoT-device-telemetry-management) | Device management with live telemetry dashboards | MQTT, InfluxDB, React |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e1b4b&height=100&section=footer" width="100%" />

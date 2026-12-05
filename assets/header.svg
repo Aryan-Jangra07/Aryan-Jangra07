@@ -1,42 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0d17"/>
-      <stop offset="1" stop-color="#151131"/>
+      <stop offset="0" stop-color="#0d1020"/>
+      <stop offset="1" stop-color="#141129"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee"/>
       <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94a3b8" opacity="0.08"/>
-    </pattern>
-    <clipPath id="frame"><rect width="1200" height="300" rx="16"/></clipPath>
   </defs>
   <style>
     text { font-family: 'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif; }
-    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,monospace; }
-    .in { opacity: 0; animation: in .9s ease-out forwards; }
-    .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; }
-    @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   </style>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="300" fill="url(#bg)"/>
-    <rect width="1200" height="300" fill="url(#dots)"/>
-    <circle cx="1000" cy="150" r="240" fill="url(#halo)"/>
-    <polygon points="1000,70 1062.5,100.1 1078,167.8 1034.7,222 965.3,222 922,167.8 937.5,100.1" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
-    <polygon points="1000,105 1035.2,122 1043.9,160 1019.5,190.5 980.5,190.5 956.1,160 964.8,122" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5"/>
-
-    <g class="in">
-      <text x="80" y="140" font-size="64" font-weight="700" fill="#f1f5f9" letter-spacing="1">Aryan Jangra</text>
-      <rect x="82" y="162" width="72" height="4" rx="2" fill="url(#accent)"/>
-    </g>
-    <text class="in d1" x="80" y="208" font-size="22" fill="#cbd5e1">Full-stack developer · cloud-native open source</text>
-    <text class="in d2 mono" x="80" y="244" font-size="15" fill="#64748b" letter-spacing="1">Bangalore, India</text>
-  </g>
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#1f2937"/>
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#bg)" stroke="#252b45" stroke-width="1.5"/>
+  <polygon points="1040,60 1086.9,82.6 1098.5,133.4 1066,174.1 1014,174.1 981.5,133.4 993.1,82.6" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="72" y="112" font-size="56" font-weight="700" fill="#f1f5f9">Aryan Jangra</text>
+  <rect x="74" y="132" width="64" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="178" font-size="21" fill="#94a3b8">Full-stack developer · Bangalore</text>
 </svg>

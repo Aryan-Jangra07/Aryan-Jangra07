@@ -1,24 +1,42 @@
-<p align="center">
-  <img src="assets/header.svg?v=4" width="100%" alt="Aryan Jangra" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1033,50:3b1d6e,100:6d28d9&height=210&section=header&text=Aryan%20Jangra&fontSize=56&fontColor=f5f3ff&fontAlignY=42&desc=Full-Stack%20Developer&descAlignY=64&descSize=20&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-stack+web+developer;Node.js+%C2%B7+Express+%C2%B7+React+%C2%B7+MongoDB;Building+real-time+dashboards+and+web+apps;Learning+through+open+source" alt="Typing SVG" />
+
+<p>
+  <img src="https://img.shields.io/badge/Location-Bangalore,_India-6d28d9?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Open_to_opportunities-16a34a?style=for-the-badge" />
 </p>
 
+</div>
+
+---
+
+### 👨‍💻 About me
+
+```js
+const aryan = {
+  role: "Full-Stack Developer",
+  location: "Bangalore, India",
+  code: ["JavaScript", "Python", "HTML", "CSS"],
+  backend: ["Node.js", "Express", "MongoDB", "InfluxDB", "MQTT"],
+  frontend: ["React", "three.js"],
+  currentlyLearning: "System design and open source",
+};
+```
+
+### 🧰 Tools & technologies
+
 <p align="center">
-  Currently contributing to
-  <a href="https://github.com/volcano-sh/volcano/pulls?q=author%3AAryan-Jangra07"><b>Volcano</b></a> ·
-  <a href="https://github.com/kubernetes-sigs/headlamp/pulls?q=author%3AAryan-Jangra07"><b>Headlamp</b></a> ·
-  <a href="https://github.com/seebom-labs/BOMHort/pulls?q=author%3AAryan-Jangra07"><b>BOMHort</b></a>
+  <img src="https://skillicons.dev/icons?i=js,python,html,css,nodejs,express,react,threejs,mongodb,git,github,vercel,vscode&perline=7" />
 </p>
 
-### Projects
+### 📌 Projects
 
-<p align="center">
-  <a href="https://countr-one.vercel.app"><img src="assets/proj-countr.svg?v=4" width="49%" alt="Countr" /></a>
-  <a href="https://volunteer-nonprofit-frontend.vercel.app"><img src="assets/proj-volunteer.svg?v=4" width="49%" alt="Volunteer Platform" /></a>
-  <a href="https://github.com/Aryan-Jangra07/IoT-device-telemetry-management"><img src="assets/proj-iot.svg?v=4" width="49%" alt="IoT Telemetry" /></a>
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| **[Countr](https://github.com/Aryan-Jangra07/countr)** · [live](https://countr-one.vercel.app) | Bookkeeping app for small shops: sales, expenses, credit, stock and GST bills | Node.js, three.js |
+| **[IoT Telemetry Platform](https://github.com/Aryan-Jangra07/IoT-device-telemetry-management)** | Manage IoT devices and view live telemetry on a dashboard | MQTT, InfluxDB, MongoDB, React |
 
-### Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,go,html,css,react,redux,nodejs,express,mongodb,postgres,docker,git,github,vscode,postman,figma&perline=9" alt="stack" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:1a1033&height=4&section=footer" width="100%" />
